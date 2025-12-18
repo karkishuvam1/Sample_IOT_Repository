@@ -1,0 +1,1 @@
+Now its time for DFD level 1. In the above image level 1 sample is shown. You have to give me the incoming and outgoing datas and make the DFD level 1. 
